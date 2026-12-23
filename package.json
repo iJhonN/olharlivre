@@ -2,24 +2,31 @@
   "name": "olhar-livre",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --test tests/unit/*.test.mts",
+    "test:e2e": "node scripts/run-e2e.mjs"
   },
   "dependencies": {
+    "@mediapipe/tasks-vision": "^1.5.0",
     "next": "16.5.3",
+    "qrcode.react": "^4.2.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "playwright": "^1.66.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

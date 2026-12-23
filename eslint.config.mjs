@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Arquivos estáticos de terceiros e service worker compilado/puro
+    "public/mediapipe/**",
+    "public/sw.js",
   ]),
 ]);
 
